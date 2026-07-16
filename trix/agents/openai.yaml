@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trix"
+  short_description: "Work on the shared Vue admin frontend"
+  default_prompt: "Use the Trix skill to work on the shared Vue 3 admin frontend, JSON renderer integration, backend contracts, and asset sync workflow."

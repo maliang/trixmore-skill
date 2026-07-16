@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lartrix"
+  short_description: "Work on Lartrix Laravel admin packages"
+  default_prompt: "Use the Lartrix skill to work on Lartrix, Laravel host apps, module Seeders, schema UI, and Trix asset integration."

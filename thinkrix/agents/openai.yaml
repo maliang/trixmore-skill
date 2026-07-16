@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thinkrix"
+  short_description: "Work on Thinkrix ThinkPHP admin packages"
+  default_prompt: "Use the Thinkrix skill to work on Thinkrix, ThinkPHP host apps, module Seeders, schema UI, and Trix asset integration."

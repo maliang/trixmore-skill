@@ -1,0 +1,4 @@
+interface:
+  display_name: "vschema-ui"
+  short_description: "Work on the Vue JSON Schema renderer"
+  default_prompt: "Use the vschema-ui skill to work on the Vue JSON Schema renderer, runtime APIs, tests, package builds, and Trix integration boundaries."
