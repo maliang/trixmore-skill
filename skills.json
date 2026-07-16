@@ -3,6 +3,8 @@
   "package": {
     "name": "trix-ecosystem-skills",
     "version": "1.0.0",
+    "repository": "https://github.com/maliang/trixmore-skill",
+    "root_layout": "repository root is the skill distribution root",
     "description": "Portable model-agent skills for Lartrix, Thinkrix, Trix, and vschema-ui."
   },
   "skills": [
